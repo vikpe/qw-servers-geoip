@@ -43,10 +43,10 @@
     "region": "Oceania",
     "country": "Australia",
     "cc": "AU",
-    "city": "Medindie",
+    "city": "Adelaide",
     "coordinates": [
-      -34.9008,
-      138.6017
+      -34.9479,
+      138.6352
     ]
   },
   "103.63.29.40": {
@@ -89,14 +89,24 @@
       -87.9954
     ]
   },
+  "118.67.199.81": {
+    "region": "Oceania",
+    "country": "New Zealand",
+    "cc": "NZ",
+    "city": "North Shore",
+    "coordinates": [
+      -36.7178,
+      174.7365
+    ]
+  },
   "122.199.32.47": {
     "region": "Oceania",
     "country": "Australia",
     "cc": "AU",
-    "city": "Adelaide",
+    "city": "Sydney",
     "coordinates": [
-      -34.9282,
-      138.5999
+      -33.8672,
+      151.1997
     ]
   },
   "128.199.52.100": {
@@ -229,6 +239,16 @@
       8.7147
     ]
   },
+  "136.33.66.249": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Overland Park",
+    "coordinates": [
+      38.867,
+      -94.7094
+    ]
+  },
   "137.66.52.225": {
     "region": "North America",
     "country": "United States",
@@ -315,8 +335,8 @@
     "cc": "AU",
     "city": "Sydney",
     "coordinates": [
-      -33.8252,
-      151.0849
+      -33.8633,
+      151.1031
     ]
   },
   "145.239.94.156": {
@@ -373,10 +393,10 @@
     "region": "Europe",
     "country": "Sweden",
     "cc": "SE",
-    "city": "G\u00e4llivare",
+    "city": "Lule\u00e5",
     "coordinates": [
-      67.1366,
-      20.6489
+      65.5864,
+      22.1457
     ]
   },
   "158.101.195.75": {
@@ -593,20 +613,20 @@
     "region": "South America",
     "country": "Brazil",
     "cc": "BR",
-    "city": "S\u00e3o Paulo",
+    "city": "Itacoatiara",
     "coordinates": [
-      -23.5558,
-      -46.6396
+      -3.13504,
+      -58.4385
     ]
   },
   "185.129.48.228": {
     "region": "Asia",
     "country": "Kazakhstan",
     "cc": "KZ",
-    "city": "Karaganda",
+    "city": "Astana",
     "coordinates": [
-      49.7989,
-      73.0994
+      51.1876,
+      71.4491
     ]
   },
   "185.157.244.204": {
@@ -643,10 +663,10 @@
     "region": "Europe",
     "country": "Poland",
     "cc": "PL",
-    "city": "Zielonka",
+    "city": "Warsaw",
     "coordinates": [
-      52.3131,
-      21.154
+      52.2761,
+      20.9348
     ]
   },
   "185.73.44.100": {
@@ -655,8 +675,8 @@
     "cc": "GB",
     "city": "London",
     "coordinates": [
-      53.7701,
-      -1.3131
+      52.0362,
+      -0.7006
     ]
   },
   "188.120.226.231": {
@@ -875,8 +895,8 @@
     "cc": "BR",
     "city": "Fortaleza",
     "coordinates": [
-      -3.73272,
-      -38.527
+      -20.5395,
+      -47.4011
     ]
   },
   "202.73.28.59": {
@@ -895,8 +915,8 @@
     "cc": "AU",
     "city": "Perth",
     "coordinates": [
-      -32.1773,
-      115.9873
+      -31.9028,
+      115.855
     ]
   },
   "203.29.240.182": {
@@ -905,8 +925,8 @@
     "cc": "AU",
     "city": "Perth",
     "coordinates": [
-      -31.8512,
-      115.8765
+      -31.8575,
+      115.8913
     ]
   },
   "206.51.245.84": {
@@ -955,8 +975,8 @@
     "cc": "SE",
     "city": "Stockholm",
     "coordinates": [
-      59.3327,
-      18.0656
+      59.3287,
+      18.0717
     ]
   },
   "212.227.245.192": {
@@ -983,10 +1003,10 @@
     "region": "Europe",
     "country": "Germany",
     "cc": "DE",
-    "city": "L\u00fcbeck",
+    "city": "Hamburg",
     "coordinates": [
-      53.8705,
-      10.6968
+      53.5522,
+      10.04
     ]
   },
   "213.183.63.213": {
@@ -1283,10 +1303,10 @@
     "region": "Europe",
     "country": "Norway",
     "cc": "NO",
-    "city": "Stange",
+    "city": "Kongsvinger",
     "coordinates": [
-      60.7185,
-      11.2025
+      60.1899,
+      11.9946
     ]
   },
   "52.240.58.168": {
@@ -1403,10 +1423,10 @@
     "region": "North America",
     "country": "United States",
     "cc": "US",
-    "city": "Turlock",
+    "city": "Ceres",
     "coordinates": [
-      37.4912,
-      -120.8559
+      37.5956,
+      -120.9633
     ]
   },
   "70.34.200.204": {
@@ -1425,8 +1445,8 @@
     "cc": "US",
     "city": "Denver",
     "coordinates": [
-      39.0238,
-      -104.4805
+      39.7392,
+      -104.99
     ]
   },
   "72.62.241.93": {
@@ -1443,10 +1463,10 @@
     "region": "North America",
     "country": "United States",
     "cc": "US",
-    "city": "Hoquiam",
+    "city": "Ferndale",
     "coordinates": [
-      46.9823,
-      -123.8801
+      48.8465,
+      -122.591
     ]
   },
   "73.23.136.211": {
@@ -1493,10 +1513,10 @@
     "region": "Europe",
     "country": "Russia",
     "cc": "RU",
-    "city": "Yekaterinburg",
+    "city": "Kazan'",
     "coordinates": [
-      56.8431,
-      60.6454
+      55.7879,
+      49.1233
     ]
   },
   "77.252.11.61": {
@@ -1505,8 +1525,8 @@
     "cc": "PL",
     "city": "Krakow",
     "coordinates": [
-      50.0892,
-      19.9658
+      50.0917,
+      19.929
     ]
   },
   "77.37.146.131": {
@@ -1565,8 +1585,8 @@
     "cc": "CZ",
     "city": "Prague",
     "coordinates": [
-      50.0766,
-      14.4464
+      50.0471,
+      14.4523
     ]
   },
   "78.72.109.73": {
@@ -1745,8 +1765,8 @@
     "cc": "KZ",
     "city": "Almaty",
     "coordinates": [
-      43.2498,
-      76.939
+      43.2525,
+      76.9115
     ]
   },
   "94.16.128.193": {
@@ -1863,10 +1883,10 @@
     "region": "North America",
     "country": "United States",
     "cc": "US",
-    "city": "Alameda",
+    "city": "Walnut Creek",
     "coordinates": [
-      37.7688,
-      -122.262
+      37.9208,
+      -122.0182
     ]
   },
   "99.72.211.125": {
@@ -1885,8 +1905,8 @@
     "cc": "US",
     "city": "Memphis",
     "coordinates": [
-      35.1209,
-      -89.8689
+      35.1128,
+      -89.9085
     ]
   }
 }
