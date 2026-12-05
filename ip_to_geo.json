@@ -259,6 +259,16 @@
       21.0093
     ]
   },
+  "138.124.25.152": {
+    "region": "Europe",
+    "country": "Sweden",
+    "cc": "SE",
+    "city": "Stockholm",
+    "coordinates": [
+      59.3287,
+      18.0717
+    ]
+  },
   "138.68.21.116": {
     "region": "North America",
     "country": "United States",
@@ -1449,16 +1459,6 @@
       101.6852
     ]
   },
-  "73.109.211.117": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Ferndale",
-    "coordinates": [
-      48.8465,
-      -122.591
-    ]
-  },
   "73.23.136.211": {
     "region": "North America",
     "country": "United States",
@@ -1687,6 +1687,16 @@
     "coordinates": [
       59.9158,
       10.8458
+    ]
+  },
+  "85.165.166.212": {
+    "region": "Europe",
+    "country": "Norway",
+    "cc": "NO",
+    "city": "Oslo",
+    "coordinates": [
+      59.9133,
+      10.7389
     ]
   },
   "85.209.118.60": {
