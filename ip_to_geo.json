@@ -179,6 +179,16 @@
       17.9651
     ]
   },
+  "130.94.107.249": {
+    "region": "South America",
+    "country": "Argentina",
+    "cc": "AR",
+    "city": "Buenos Aires",
+    "coordinates": [
+      -34.6142,
+      -58.3811
+    ]
+  },
   "132.226.245.213": {
     "region": "South America",
     "country": "Brazil",
@@ -1329,6 +1339,16 @@
       -119.70058
     ]
   },
+  "54.170.249.209": {
+    "region": "Europe",
+    "country": "Ireland",
+    "cc": "IE",
+    "city": "Dublin",
+    "coordinates": [
+      53.33306,
+      -6.24889
+    ]
+  },
   "54.94.165.196": {
     "region": "South America",
     "country": "Brazil",
@@ -1587,16 +1607,6 @@
     "coordinates": [
       55.6078,
       12.9982
-    ]
-  },
-  "78.92.203.103": {
-    "region": "Europe",
-    "country": "Hungary",
-    "cc": "HU",
-    "city": "T\u00f6r\u00f6kb\u00e1lint",
-    "coordinates": [
-      47.4277,
-      18.9191
     ]
   },
   "78.92.239.98": {
