@@ -139,16 +139,6 @@
       -82.99879
     ]
   },
-  "13.247.30.86": {
-    "region": "Africa",
-    "country": "South Africa",
-    "cc": "ZA",
-    "city": "Cape Town",
-    "coordinates": [
-      -33.92584,
-      18.42322
-    ]
-  },
   "13.79.234.207": {
     "region": "Europe",
     "country": "Ireland",
@@ -667,16 +657,6 @@
     "coordinates": [
       59.3287,
       18.0717
-    ]
-  },
-  "185.236.108.250": {
-    "region": "Europe",
-    "country": "Poland",
-    "cc": "PL",
-    "city": "Warsaw",
-    "coordinates": [
-      52.2761,
-      20.9348
     ]
   },
   "185.73.44.100": {
@@ -1339,16 +1319,6 @@
       -119.70058
     ]
   },
-  "54.170.249.209": {
-    "region": "Europe",
-    "country": "Ireland",
-    "cc": "IE",
-    "city": "Dublin",
-    "coordinates": [
-      53.33306,
-      -6.24889
-    ]
-  },
   "54.94.165.196": {
     "region": "South America",
     "country": "Brazil",
@@ -1609,6 +1579,16 @@
       12.9982
     ]
   },
+  "78.92.202.115": {
+    "region": "Europe",
+    "country": "Hungary",
+    "cc": "HU",
+    "city": "T\u00f6r\u00f6kb\u00e1lint",
+    "coordinates": [
+      47.4277,
+      18.9191
+    ]
+  },
   "78.92.239.98": {
     "region": "Europe",
     "country": "Hungary",
@@ -1697,16 +1677,6 @@
     "coordinates": [
       59.9158,
       10.8458
-    ]
-  },
-  "85.165.166.212": {
-    "region": "Europe",
-    "country": "Norway",
-    "cc": "NO",
-    "city": "Oslo",
-    "coordinates": [
-      59.9133,
-      10.7389
     ]
   },
   "85.209.118.60": {
