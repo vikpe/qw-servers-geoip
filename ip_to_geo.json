@@ -29,16 +29,6 @@
       153.093
     ]
   },
-  "103.151.65.19": {
-    "region": "Oceania",
-    "country": "Australia",
-    "cc": "AU",
-    "city": "Kippa-Ring",
-    "coordinates": [
-      -27.2262,
-      153.093
-    ]
-  },
   "103.195.53.179": {
     "region": "Oceania",
     "country": "Australia",
@@ -489,16 +479,6 @@
       -46.6361
     ]
   },
-  "164.163.10.137": {
-    "region": "North America",
-    "country": "Panama",
-    "cc": "PA",
-    "city": "Panama City",
-    "coordinates": [
-      8.98185,
-      -79.5227
-    ]
-  },
   "165.232.81.173": {
     "region": "Europe",
     "country": "The Netherlands",
@@ -897,16 +877,6 @@
     "coordinates": [
       -38.6682,
       178.0293
-    ]
-  },
-  "202.87.162.206": {
-    "region": "Oceania",
-    "country": "Australia",
-    "cc": "AU",
-    "city": "Perth",
-    "coordinates": [
-      -31.9028,
-      115.855
     ]
   },
   "203.29.240.182": {
@@ -1449,16 +1419,6 @@
       101.6852
     ]
   },
-  "73.23.136.211": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Bonita Springs",
-    "coordinates": [
-      26.3771,
-      -81.7334
-    ]
-  },
   "73.23.203.172": {
     "region": "North America",
     "country": "United States",
@@ -1517,16 +1477,6 @@
     "coordinates": [
       55.7487,
       37.6187
-    ]
-  },
-  "77.42.23.214": {
-    "region": "Europe",
-    "country": "Finland",
-    "cc": "FI",
-    "city": "Helsinki",
-    "coordinates": [
-      60.1719,
-      24.9347
     ]
   },
   "77.55.194.24": {
