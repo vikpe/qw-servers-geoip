@@ -659,16 +659,6 @@
       37.5773
     ]
   },
-  "188.166.161.185": {
-    "region": "Europe",
-    "country": "Germany",
-    "cc": "DE",
-    "city": "Frankfurt am Main",
-    "coordinates": [
-      50.1169,
-      8.6837
-    ]
-  },
   "188.226.133.102": {
     "region": "Europe",
     "country": "The Netherlands",
@@ -807,16 +797,6 @@
     "coordinates": [
       32.7797,
       -96.8022
-    ]
-  },
-  "2.27.112.107": {
-    "region": "South America",
-    "country": "Brazil",
-    "cc": "BR",
-    "city": "S\u00e3o Paulo",
-    "coordinates": [
-      -23.5475,
-      -46.6361
     ]
   },
   "20.106.48.249": {
@@ -1107,16 +1087,6 @@
     "coordinates": [
       52.3716,
       4.8883
-    ]
-  },
-  "38.57.161.19": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Austin",
-    "coordinates": [
-      30.2625,
-      -97.7463
     ]
   },
   "45.124.55.179": {
@@ -1419,6 +1389,16 @@
       101.6852
     ]
   },
+  "73.23.136.211": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Bonita Springs",
+    "coordinates": [
+      26.3771,
+      -81.7334
+    ]
+  },
   "73.23.203.172": {
     "region": "North America",
     "country": "United States",
@@ -1447,16 +1427,6 @@
     "coordinates": [
       38.3048,
       -85.5865
-    ]
-  },
-  "77.239.212.26": {
-    "region": "Europe",
-    "country": "Russia",
-    "cc": "RU",
-    "city": "Kazan'",
-    "coordinates": [
-      55.7879,
-      49.1233
     ]
   },
   "77.252.11.61": {
