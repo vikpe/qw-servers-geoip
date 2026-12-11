@@ -969,6 +969,16 @@
       11.0783
     ]
   },
+  "216.128.174.165": {
+    "region": "South America",
+    "country": "Brazil",
+    "cc": "BR",
+    "city": "Osasco",
+    "coordinates": [
+      -23.5312,
+      -46.7901
+    ]
+  },
   "216.249.103.87": {
     "region": "North America",
     "country": "United States",
@@ -1087,6 +1097,16 @@
     "coordinates": [
       52.3716,
       4.8883
+    ]
+  },
+  "38.57.161.19": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Austin",
+    "coordinates": [
+      30.2625,
+      -97.7463
     ]
   },
   "45.124.55.179": {
@@ -1399,16 +1419,6 @@
       -81.7334
     ]
   },
-  "73.23.203.172": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Cape Coral",
-    "coordinates": [
-      26.6909,
-      -81.9483
-    ]
-  },
   "75.188.198.254": {
     "region": "North America",
     "country": "United States",
@@ -1427,6 +1437,16 @@
     "coordinates": [
       38.3048,
       -85.5865
+    ]
+  },
+  "77.239.212.26": {
+    "region": "Europe",
+    "country": "Russia",
+    "cc": "RU",
+    "city": "Kazan'",
+    "coordinates": [
+      55.7879,
+      49.1233
     ]
   },
   "77.252.11.61": {
@@ -1539,16 +1559,6 @@
       -46.6361
     ]
   },
-  "79.241.109.236": {
-    "region": "Europe",
-    "country": "Germany",
-    "cc": "DE",
-    "city": "Iserlohn",
-    "coordinates": [
-      51.3837,
-      7.7127
-    ]
-  },
   "80.211.201.216": {
     "region": "Europe",
     "country": "Czechia",
@@ -1587,6 +1597,16 @@
     "coordinates": [
       59.8983,
       30.2618
+    ]
+  },
+  "84.154.179.10": {
+    "region": "Europe",
+    "country": "Germany",
+    "cc": "DE",
+    "city": "Iserlohn",
+    "coordinates": [
+      51.3837,
+      7.7127
     ]
   },
   "85.137.228.112": {
