@@ -439,16 +439,6 @@
       139.6899
     ]
   },
-  "160.222.158.61": {
-    "region": "Oceania",
-    "country": "Australia",
-    "cc": "AU",
-    "city": "Melbourne",
-    "coordinates": [
-      -37.8159,
-      144.9669
-    ]
-  },
   "161.153.62.180": {
     "region": "North America",
     "country": "United States",
@@ -1419,6 +1409,16 @@
       -81.7334
     ]
   },
+  "73.23.203.172": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Cape Coral",
+    "coordinates": [
+      26.6909,
+      -81.9483
+    ]
+  },
   "75.188.198.254": {
     "region": "North America",
     "country": "United States",
@@ -1427,16 +1427,6 @@
     "coordinates": [
       40.0536,
       -83.0115
-    ]
-  },
-  "76.181.135.226": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Louisville",
-    "coordinates": [
-      38.3048,
-      -85.5865
     ]
   },
   "77.239.212.26": {
@@ -1599,16 +1589,6 @@
       30.2618
     ]
   },
-  "84.154.179.10": {
-    "region": "Europe",
-    "country": "Germany",
-    "cc": "DE",
-    "city": "Iserlohn",
-    "coordinates": [
-      51.3837,
-      7.7127
-    ]
-  },
   "85.137.228.112": {
     "region": "Europe",
     "country": "Norway",
@@ -1687,6 +1667,16 @@
     "coordinates": [
       43.2525,
       76.9115
+    ]
+  },
+  "93.232.110.108": {
+    "region": "Europe",
+    "country": "Germany",
+    "cc": "DE",
+    "city": "Iserlohn",
+    "coordinates": [
+      51.3708,
+      7.6162
     ]
   },
   "94.16.128.193": {
