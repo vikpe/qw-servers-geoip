@@ -29,6 +29,16 @@
       153.093
     ]
   },
+  "103.151.65.19": {
+    "region": "Oceania",
+    "country": "Australia",
+    "cc": "AU",
+    "city": "Kippa-Ring",
+    "coordinates": [
+      -27.2262,
+      153.093
+    ]
+  },
   "103.195.53.179": {
     "region": "Oceania",
     "country": "Australia",
@@ -157,16 +167,6 @@
     "coordinates": [
       59.3565,
       17.9651
-    ]
-  },
-  "130.94.107.249": {
-    "region": "South America",
-    "country": "Argentina",
-    "cc": "AR",
-    "city": "Buenos Aires",
-    "coordinates": [
-      -34.6142,
-      -58.3811
     ]
   },
   "132.226.245.213": {
@@ -309,6 +309,16 @@
       -111.9956
     ]
   },
+  "143.95.2.113": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Jacksonville",
+    "coordinates": [
+      30.2439,
+      -81.532
+    ]
+  },
   "144.202.66.126": {
     "region": "North America",
     "country": "United States",
@@ -317,16 +327,6 @@
     "coordinates": [
       32.7889,
       -96.8021
-    ]
-  },
-  "144.6.14.154": {
-    "region": "Oceania",
-    "country": "Australia",
-    "cc": "AU",
-    "city": "Sydney",
-    "coordinates": [
-      -33.8633,
-      151.1031
     ]
   },
   "145.239.94.156": {
@@ -567,16 +567,6 @@
     "coordinates": [
       33.349,
       -96.5486
-    ]
-  },
-  "176.210.100.6": {
-    "region": "Europe",
-    "country": "Russia",
-    "cc": "RU",
-    "city": "Omsk",
-    "coordinates": [
-      54.9896,
-      73.3729
     ]
   },
   "178.79.135.210": {
@@ -879,6 +869,16 @@
       -87.6517
     ]
   },
+  "207.135.130.237": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Clearfield",
+    "coordinates": [
+      41.1315,
+      -112.0469
+    ]
+  },
   "207.148.5.167": {
     "region": "North America",
     "country": "United States",
@@ -1067,16 +1067,6 @@
     "coordinates": [
       32.8771,
       -80.013
-    ]
-  },
-  "38.124.152.155": {
-    "region": "Europe",
-    "country": "The Netherlands",
-    "cc": "NL",
-    "city": "Amsterdam",
-    "coordinates": [
-      52.3716,
-      4.8883
     ]
   },
   "38.57.161.19": {
@@ -1417,6 +1407,16 @@
     "coordinates": [
       40.0536,
       -83.0115
+    ]
+  },
+  "76.181.135.226": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Louisville",
+    "coordinates": [
+      38.3048,
+      -85.5865
     ]
   },
   "77.239.212.26": {
@@ -1797,16 +1797,6 @@
     "coordinates": [
       39.0176,
       -95.7431
-    ]
-  },
-  "99.72.255.45": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Memphis",
-    "coordinates": [
-      35.1128,
-      -89.9085
     ]
   }
 }
