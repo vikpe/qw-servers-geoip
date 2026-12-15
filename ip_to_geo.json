@@ -329,6 +329,16 @@
       -96.8021
     ]
   },
+  "144.6.14.154": {
+    "region": "Oceania",
+    "country": "Australia",
+    "cc": "AU",
+    "city": "Sydney",
+    "coordinates": [
+      -33.8633,
+      151.1031
+    ]
+  },
   "145.239.94.156": {
     "region": "Europe",
     "country": "Poland",
@@ -1069,6 +1079,16 @@
       -80.013
     ]
   },
+  "38.124.152.155": {
+    "region": "Europe",
+    "country": "The Netherlands",
+    "cc": "NL",
+    "city": "Amsterdam",
+    "coordinates": [
+      52.3716,
+      4.8883
+    ]
+  },
   "38.57.161.19": {
     "region": "North America",
     "country": "United States",
@@ -1227,16 +1247,6 @@
     "coordinates": [
       60.1899,
       11.9946
-    ]
-  },
-  "52.240.58.168": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Boydton",
-    "coordinates": [
-      36.677696,
-      -78.37471
     ]
   },
   "52.89.197.170": {
