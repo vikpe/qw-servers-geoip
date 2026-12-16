@@ -579,6 +579,16 @@
       -96.5486
     ]
   },
+  "176.210.100.6": {
+    "region": "Europe",
+    "country": "Russia",
+    "cc": "RU",
+    "city": "Omsk",
+    "coordinates": [
+      54.9896,
+      73.3729
+    ]
+  },
   "178.79.135.210": {
     "region": "Europe",
     "country": "United Kingdom",
@@ -1247,6 +1257,16 @@
     "coordinates": [
       60.1899,
       11.9946
+    ]
+  },
+  "52.240.58.168": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Boydton",
+    "coordinates": [
+      36.677696,
+      -78.37471
     ]
   },
   "52.89.197.170": {
