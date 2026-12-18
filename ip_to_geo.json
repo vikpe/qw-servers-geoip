@@ -599,16 +599,6 @@
       -0.1278
     ]
   },
-  "179.188.193.113": {
-    "region": "South America",
-    "country": "Brazil",
-    "cc": "BR",
-    "city": "Itacoatiara",
-    "coordinates": [
-      -3.13504,
-      -58.4385
-    ]
-  },
   "185.129.48.228": {
     "region": "Asia",
     "country": "Kazakhstan",
@@ -1599,6 +1589,16 @@
       30.2618
     ]
   },
+  "84.154.182.176": {
+    "region": "Europe",
+    "country": "Germany",
+    "cc": "DE",
+    "city": "Iserlohn",
+    "coordinates": [
+      51.3837,
+      7.7127
+    ]
+  },
   "85.137.228.112": {
     "region": "Europe",
     "country": "Norway",
@@ -1677,16 +1677,6 @@
     "coordinates": [
       43.2525,
       76.9115
-    ]
-  },
-  "93.232.110.108": {
-    "region": "Europe",
-    "country": "Germany",
-    "cc": "DE",
-    "city": "Iserlohn",
-    "coordinates": [
-      51.3708,
-      7.6162
     ]
   },
   "94.16.128.193": {
