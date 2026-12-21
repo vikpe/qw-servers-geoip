@@ -249,16 +249,6 @@
       21.0093
     ]
   },
-  "138.124.25.152": {
-    "region": "Europe",
-    "country": "Sweden",
-    "cc": "SE",
-    "city": "Stockholm",
-    "coordinates": [
-      59.3287,
-      18.0717
-    ]
-  },
   "138.68.21.116": {
     "region": "North America",
     "country": "United States",
@@ -1577,16 +1567,6 @@
     "coordinates": [
       -23.5475,
       -46.6361
-    ]
-  },
-  "8.236.221.134": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Dallas",
-    "coordinates": [
-      32.7766,
-      -96.7969
     ]
   },
   "80.211.201.216": {
