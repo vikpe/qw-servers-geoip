@@ -229,16 +229,6 @@
       8.7147
     ]
   },
-  "137.66.52.225": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Gunnison",
-    "coordinates": [
-      38.7946,
-      -106.535
-    ]
-  },
   "137.74.7.185": {
     "region": "Europe",
     "country": "Poland",
@@ -557,6 +547,16 @@
     "coordinates": [
       33.349,
       -96.5486
+    ]
+  },
+  "176.137.39.91": {
+    "region": "Europe",
+    "country": "France",
+    "cc": "FR",
+    "city": "Castelginest",
+    "coordinates": [
+      43.696,
+      1.4296
     ]
   },
   "176.210.100.6": {
@@ -1527,16 +1527,6 @@
     "coordinates": [
       55.6078,
       12.9982
-    ]
-  },
-  "78.92.193.183": {
-    "region": "Europe",
-    "country": "Hungary",
-    "cc": "HU",
-    "city": "T\u00f6r\u00f6kb\u00e1lint",
-    "coordinates": [
-      47.4277,
-      18.9191
     ]
   },
   "78.92.239.98": {
