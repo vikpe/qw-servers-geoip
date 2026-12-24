@@ -579,16 +579,6 @@
       -0.1278
     ]
   },
-  "185.129.48.228": {
-    "region": "Asia",
-    "country": "Kazakhstan",
-    "cc": "KZ",
-    "city": "Astana",
-    "coordinates": [
-      51.1876,
-      71.4491
-    ]
-  },
   "185.157.244.204": {
     "region": "Europe",
     "country": "France",
@@ -1527,16 +1517,6 @@
     "coordinates": [
       55.6078,
       12.9982
-    ]
-  },
-  "78.92.239.98": {
-    "region": "Europe",
-    "country": "Hungary",
-    "cc": "HU",
-    "city": "Balatonlelle",
-    "coordinates": [
-      46.7841,
-      17.6892
     ]
   },
   "79.182.128.147": {
