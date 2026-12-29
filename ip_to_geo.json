@@ -579,6 +579,16 @@
       -0.1278
     ]
   },
+  "185.129.48.228": {
+    "region": "Asia",
+    "country": "Kazakhstan",
+    "cc": "KZ",
+    "city": "Astana",
+    "coordinates": [
+      51.1876,
+      71.4491
+    ]
+  },
   "185.157.244.204": {
     "region": "Europe",
     "country": "France",
@@ -647,16 +657,6 @@
     "coordinates": [
       52.352,
       4.9392
-    ]
-  },
-  "189.12.82.57": {
-    "region": "Europe",
-    "country": "Lithuania",
-    "cc": "LT",
-    "city": "Vilnius",
-    "coordinates": [
-      54.6872,
-      25.2797
     ]
   },
   "191.255.7.241": {
@@ -1029,6 +1029,16 @@
       39.1841
     ]
   },
+  "31.184.245.20": {
+    "region": "South America",
+    "country": "Argentina",
+    "cc": "AR",
+    "city": "Burzaco",
+    "coordinates": [
+      -34.8276,
+      -58.4134
+    ]
+  },
   "34.148.103.12": {
     "region": "North America",
     "country": "United States",
@@ -1187,16 +1197,6 @@
     "coordinates": [
       59.2885,
       17.9612
-    ]
-  },
-  "47.6.228.64": {
-    "region": "North America",
-    "country": "United States",
-    "cc": "US",
-    "city": "Medford",
-    "coordinates": [
-      42.2808,
-      -122.9047
     ]
   },
   "49.12.2.62": {
@@ -1629,6 +1629,16 @@
       16.9014
     ]
   },
+  "85.24.246.246": {
+    "region": "Europe",
+    "country": "Sweden",
+    "cc": "SE",
+    "city": "Degerfors",
+    "coordinates": [
+      59.242,
+      14.4262
+    ]
+  },
   "85.28.131.207": {
     "region": "Europe",
     "country": "Poland",
@@ -1687,16 +1697,6 @@
     "coordinates": [
       50.6924,
       3.20113
-    ]
-  },
-  "94.254.23.181": {
-    "region": "Europe",
-    "country": "Sweden",
-    "cc": "SE",
-    "city": "Uddeholm",
-    "coordinates": [
-      60.0179,
-      13.6092
     ]
   },
   "94.29.37.117": {
