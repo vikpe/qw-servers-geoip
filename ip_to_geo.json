@@ -619,6 +619,16 @@
       18.0717
     ]
   },
+  "185.236.108.250": {
+    "region": "Europe",
+    "country": "Poland",
+    "cc": "PL",
+    "city": "Warsaw",
+    "coordinates": [
+      52.2761,
+      20.9348
+    ]
+  },
   "185.73.44.100": {
     "region": "Europe",
     "country": "United Kingdom",
@@ -1089,6 +1099,16 @@
       4.8883
     ]
   },
+  "38.194.184.14": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Uniontown",
+    "coordinates": [
+      39.9001,
+      -79.7164
+    ]
+  },
   "38.57.161.19": {
     "region": "North America",
     "country": "United States",
@@ -1517,6 +1537,16 @@
     "coordinates": [
       55.6078,
       12.9982
+    ]
+  },
+  "78.92.192.64": {
+    "region": "Europe",
+    "country": "Hungary",
+    "cc": "HU",
+    "city": "T\u00f6r\u00f6kb\u00e1lint",
+    "coordinates": [
+      47.4277,
+      18.9191
     ]
   },
   "79.182.128.147": {
