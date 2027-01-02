@@ -319,6 +319,16 @@
       17.03
     ]
   },
+  "146.190.19.127": {
+    "region": "Europe",
+    "country": "The Netherlands",
+    "cc": "NL",
+    "city": "Amsterdam",
+    "coordinates": [
+      52.352,
+      4.9392
+    ]
+  },
   "149.28.62.121": {
     "region": "North America",
     "country": "United States",
@@ -337,6 +347,16 @@
     "coordinates": [
       53.55073,
       9.99302
+    ]
+  },
+  "152.44.208.125": {
+    "region": "North America",
+    "country": "United States",
+    "cc": "US",
+    "city": "Black Diamond",
+    "coordinates": [
+      47.3168,
+      -121.9958
     ]
   },
   "152.67.110.136": {
@@ -459,16 +479,6 @@
       -46.6361
     ]
   },
-  "165.232.81.173": {
-    "region": "Europe",
-    "country": "The Netherlands",
-    "cc": "NL",
-    "city": "Amsterdam",
-    "coordinates": [
-      52.352,
-      4.9392
-    ]
-  },
   "167.235.195.116": {
     "region": "Europe",
     "country": "Germany",
@@ -547,16 +557,6 @@
     "coordinates": [
       33.349,
       -96.5486
-    ]
-  },
-  "176.137.39.91": {
-    "region": "Europe",
-    "country": "France",
-    "cc": "FR",
-    "city": "Castelginest",
-    "coordinates": [
-      43.696,
-      1.4296
     ]
   },
   "176.210.100.6": {
@@ -869,14 +869,14 @@
       115.8913
     ]
   },
-  "206.51.245.84": {
+  "205.134.215.74": {
     "region": "North America",
     "country": "United States",
     "cc": "US",
-    "city": "Chicago",
+    "city": "Puyallup",
     "coordinates": [
-      41.8483,
-      -87.6517
+      47.1037,
+      -122.3235
     ]
   },
   "207.135.130.237": {
